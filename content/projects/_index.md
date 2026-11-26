@@ -74,7 +74,7 @@ for more details.
 |:------:|:------------------:|:-------------------------------------------:|:------------------------:|:---------------------:|
 |   1    | Business Investor  | Rhett Adam, Alysia Shang                    | 10.3, 10.4, 11.4         | 11.4                  |
 |   2    |  Telemarketer      | Aliya Eissa, Blanche Stora                  | 13.2, 13.3, 14.1         | 13.3                  |
-|   3    | Business Investor  | Thomas Doherty, Amelia Tejada               | 10.3, 11.2, 11.3         | 11.3                  |
+|   3    | Business Investor  | Thomas Doherty, Amilia Tejada               | 10.3, 11.2, 11.3         | 11.3                  |
 |   4    |  Telemarketer      | Sawsan Ahmed, Yi He, Yidi Wang              | 13.2, 13.4, 13.5, 14.8   | 14.8                  |
 
 
@@ -104,17 +104,27 @@ for more details.
 * Presentations Dec. 1--3.
 * Written report due Dec. 19.
 
-<!-- 
 ### Presentation Schedule
+
 
 | Monday Dec. 1              | Wednesday Dec. 3           |
 |:--------------------------:|:--------------------------:|
-|    Ava Brooks              |     George Albu            |
-|    Samir Cancel Matos      |     Mona Gerges            |
-|    Cora Jackson            |     Sarah Markley          |
-|    Arisa Okamoto           |     Eloise Shehan          |
-|    Adele Shen              |     Zihan Sun              |
-|    Ari Sussman             |     Alexis Wan             |
+| Sawsan Ahmed               | Rhett Adam                 |
+| Thomas Doherty             | Aliya Eissa                |
+| Blanche Stora              | Yi He                      |
+| Yidi Want                  | Alysia Shang               |
+|                            | Amilia Tejada              |
+
+
+You will have 10 minutes for your presentation. You should 
+describe:
+
+1. Brief introduction
+   * The problem you are exploring with your model
+   * How you chose a model to explore that problem
+2. How you modified or extended your model
+3. What experiments you did with your model
+4. What you found out from your experiments
 
 Before class on the day you're going to present, please upload your
 presentation file (Powerpoint, PDF, etc.) to the 
