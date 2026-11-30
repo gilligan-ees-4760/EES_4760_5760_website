@@ -107,12 +107,12 @@ for more details.
 ### Presentation Schedule
 
 
-| Monday Dec. 1              | Wednesday Dec. 3           |
+| Tuesday Dec. 1              | Thursday Dec. 3           |
 |:--------------------------:|:--------------------------:|
 | Sawsan Ahmed               | Rhett Adam                 |
 | Thomas Doherty             | Aliya Eissa                |
 | Blanche Stora              | Yi He                      |
-| Yidi Want                  | Alysia Shang               |
+| Yidi Wang                  | Alysia Shang               |
 |                            | Amilia Tejada              |
 
 
