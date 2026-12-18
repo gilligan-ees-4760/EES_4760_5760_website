@@ -130,6 +130,12 @@ ignoreFiles = ["\\.Rmd$", "\\.Rmarkdown$", "_files$", "_cache$", "_scripts$", "_
   name = "Tools"
   pre = "<i class=\"sidebar-button-icon fas fa-lg fa-wrench\"></i> "
   url = "/tools"
+[[menu.main]]
+  weight = 8
+  identifier = "resources"
+  name = "Resources"
+  pre = "<i class=\"sidebar-button-icon fas fa-lg fa-toolbox\"></i> "
+  url = "/resources"
 
 [[menu.footer]]
   weight = 2

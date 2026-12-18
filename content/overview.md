@@ -4,6 +4,22 @@ date: "2021-08-26T00:00:00"
 ---
 #### <a href="/files/EES_4760_5760_Syllabus.pdf" target="_blank"><i class="fa fa-file-pdf-o" style="margin-right:0.25em;"></i> **Printable syllabus**</a>
 
+### Update
+
+I have added a new page [Resources](/resources) with a list of 
+resources for agent-based modeling that go beyond what we covered 
+this semester.
+
+The resources include both a list of NetLogo tools that we did not
+have time to cover and a list of modeling frameworks in other languages,
+including Python, Java, C++, Julia, and Rust. 
+
+Some of these frameworks are 
+suitable for very large models that can run on high-performance 
+computing clusters or supercomputers. Others are powerful frameworks
+that are suitable for running on your laptop or a powerful desktop 
+compuer
+
 # **Course Description**
 
 ## Basic Info:
