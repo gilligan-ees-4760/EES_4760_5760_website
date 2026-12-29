@@ -41,6 +41,7 @@ Corel Auto-Preserve/
 *.aux
 *.bak
 *.bbl
+*.bib.sav
 *.blg
 *.glo
 *.ilg
@@ -51,6 +52,7 @@ Corel Auto-Preserve/
 *.toc
 *.synctex.gz
 *-concordance.tex
+tmp*.tex
 #
 # NetLogo temporary files
 #
